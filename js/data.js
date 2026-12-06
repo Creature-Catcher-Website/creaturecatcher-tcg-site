@@ -12,7 +12,7 @@ const CONFIG = {
 
   // Accounts: create a free Firebase project (console.firebase.google.com), turn on Authentication > Email/Password
   // and Firestore, then paste the web app config here. Leave apiKey empty and accounts stay switched off.
-  firebase: { apiKey: '', authDomain: '', projectId: '', appId: '' },
+   firebase: { apiKey: 'AIzaSyA9oyxS4UE-aDqVwEBYIs47iSKhI28MXAU', authDomain: 'creature-catcher-website.firebaseapp.com', projectId: 'creature-catcher-website', appId: '1:1026475353869:web:de6d355d618c0ef8673244' },
 
   // Shipping (US only), priced by total package weight in ounces (products + packaging).
   // Rates are USPS RETAIL prices from Price List Notice 123 (effective Oct 4, 2026), Ground Advantage Zone 5,
