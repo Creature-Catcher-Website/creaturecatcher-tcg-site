@@ -48,7 +48,7 @@ const PRODUCTS = [
   { id: 'first-edition-booster-box', name: 'First Edition Booster Box', price: 124.99, sale: 99.99, inStock: false, weightOz: 18.75, // 25 packs x 0.75 oz
    
     desc: 'A sealed box of First Edition booster packs. Currently sold out; join the newsletter to hear about restocks.', image: '' },
-  { id: '1st-edition-pack', name: '1st Edition Pack', price: 4.99, sale: 3.99, inStock: true, weightOz: 0.75, // about 21 g, like a Pokémon pack
+  { id: '1st-edition-pack', name: '1st Edition Pack', price: 4.99, sale: 3.99, inStock: false, weightOz: 0.75, // about 21 g, like a Pokémon pack
    
     desc: 'One First Edition booster pack. Open it and see which creatures you catch.', image: '' }
 ];
