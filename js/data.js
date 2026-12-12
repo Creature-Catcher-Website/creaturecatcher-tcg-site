@@ -1,7 +1,7 @@
 /* ===== Edit this file to change site content ===== */
 const CONFIG = {
   name: 'Creature Catcher',
-  email: 'Gimkids951@gmail.com',
+  email: 'support@creaturecatchertcg.com',
   phone: '',                       // add your phone number
   address: '',                     // add your city/state if you want it shown
   youtube: 'https://www.youtube.com/@CreatureCatcher-dl',
