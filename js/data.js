@@ -7,7 +7,7 @@ const CONFIG = {
   youtube: 'https://www.youtube.com/@CreatureCatcher-dl',
   instagram: '',                   // paste your Instagram URL here and the link appears automatically
   founded: 'December 4th, 2025',
-  paypalClientId: 'YOUR_PAYPAL_CLIENT_ID', // from developer.paypal.com > Apps & Credentials
+  paypalClientId: 'BAAv5MGq_dk63jNhLjjwyGL_CH5uYYt56DmgmFuBCRQv71ptXdj6Yjf-GRz3MFTczQQzOioT4hbMniDh7I', // from developer.paypal.com > Apps & Credentials
   currency: 'USD',
 
   // Accounts: create a free Firebase project (console.firebase.google.com), turn on Authentication > Email/Password
