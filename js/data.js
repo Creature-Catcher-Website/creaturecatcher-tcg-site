@@ -7,7 +7,7 @@ const CONFIG = {
   youtube: 'https://www.youtube.com/@CreatureCatcher-dl',
   instagram: '',                   // paste your Instagram URL here and the link appears automatically
   founded: 'December 4th, 2025',
-  paypalClientId: 'BAAv5MGq_dk63jNhLjjwyGL_CH5uYYt56DmgmFuBCRQv71ptXdj6Yjf-GRz3MFTczQQzOioT4hbMniDh7I', // from developer.paypal.com > Apps & Credentials
+  paypalClientId: 'BAAoFPgeVwutGNiZRMoLzI7uKaLPLfMlFx82RNsAkujuiou6i_j3SDLR_JqxigztaZkpVDtdp_P1wWIaFo', // from developer.paypal.com > Apps & Credentials
   currency: 'USD',
 
   // Accounts: create a free Firebase project (console.firebase.google.com), turn on Authentication > Email/Password
@@ -48,7 +48,7 @@ const PRODUCTS = [
   { id: 'first-edition-booster-box', name: 'First Edition Booster Box', price: 124.99, sale: 99.99, inStock: false, weightOz: 18.75, // 25 packs x 0.75 oz
    
     desc: 'A sealed box of First Edition booster packs. Currently sold out; join the newsletter to hear about restocks.', image: '' },
-  { id: '1st-edition-pack', name: '1st Edition Pack', price: 4.99, sale: 3.99, inStock: true, weightOz: 0.75, // about 21 g, like a Pokémon pack
+  { id: '1st-edition-pack', name: '1st Edition Pack', price: 4.99, sale: 3.99, inStock: false, weightOz: 0.75, // about 21 g, like a Pokémon pack
    
     desc: 'One First Edition booster pack. Open it and see which creatures you catch.', image: '' }
 ];
