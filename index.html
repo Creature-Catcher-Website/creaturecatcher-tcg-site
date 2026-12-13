@@ -130,10 +130,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!v('fn') || !v('ln') || !v('em') || !v('msg') || !$('#em').checkValidity()) {
       msg.className = 'form-msg err'; msg.textContent = 'Fill in your name, a valid email and a message, then send again.'; return;
     }
-    // Opens the visitor's email app. To send without it, point this at a form service (Formspree, Web3Forms).
-    const body = `From: ${v('fn')} ${v('ln')} (${v('em')})\n\n${v('msg')}`;
-    location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(v('sub') || 'Website message')}&body=${encodeURIComponent(body)}`;
-    msg.className = 'form-msg ok'; msg.textContent = 'Your email app should open with the message ready to send.';
+        msg.className = 'form-msg'; msg.textContent = 'Sending...';
+    fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ access_key: '7773abb2-e9be-426c-b349-47c9ef1e1a6c', subject: v('sub') || 'Website message', name: v('fn') + ' ' + v('ln'), email: v('em'), message: v('msg') }) })
+      .then(r => r.json()).then(d => {
+        if (d.success) { msg.className = 'form-msg ok'; msg.textContent = 'Message sent. We will reply by email.'; e.target.reset(); }
+        else throw new Error();
+      }).catch(() => { msg.className = 'form-msg err'; msg.textContent = 'Could not send. Email us at ' + CONFIG.email + ' instead.'; });
   });
 });
 </script>
