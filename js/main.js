@@ -180,7 +180,7 @@ function buildLayout() {
     e.preventDefault();
     const em = $('#news-email').value.trim(); const list = store.get('cc_news', []);
     if (!list.includes(em)) list.push(em); store.set('cc_news', list);
-    // To collect real signups, post `em` to your email service (Mailchimp, Buttondown, etc.) here.
+     fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ access_key: '7773abb2-e9be-426c-b349-47c9ef1e1a6c', subject: 'Newsletter signup', email: em, message: 'New newsletter signup: ' + em }) }).catch(() => {});
     e.target.reset(); toast('Subscribed. Watch your inbox for new releases.');
   };
   Cart.render();
