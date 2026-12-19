@@ -199,3 +199,4 @@ function productCard(p) {
 document.addEventListener('click', e => { const b = e.target.closest('[data-add]'); if (b) Cart.add(b.dataset.add); });
 
 document.addEventListener('DOMContentLoaded', buildLayout);
+(() => { const s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token": "8899751c6d4040318351b0ef54fa1817"}'; document.head.appendChild(s); })();
