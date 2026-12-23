@@ -230,5 +230,10 @@ dialog.lb::backdrop{background:rgba(8,20,13,.75)}
 .brand,.nav a,.cart-btn,.sub-toggle{white-space:nowrap}
 .nav{gap:0}
 .nav a{font-size:.95rem;padding:8px 9px}
+/* ===== TERRAMARINE (deep sea) theme. Delete this whole block to go back to green. ===== */
+:root{--moss:#0b3a5c;--moss-d:#072a45;--ink:#04131f;--paper:#eef6f9;--line:#cfe1e8;--muted:#4a6270}
+.hero{background:linear-gradient(180deg,#0b3a5c 0%,#04131f 100%)}
+.section.dark p,.page-head p{color:#cfe3ee}
+.hero p,.site-footer{color:#b9cfdb}
 .brand{font-size:1.15rem}
 @media(max-width:1180px){.menu-toggle{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;align-items:stretch;padding:12px 4%;margin:0}.nav.open{display:flex}.cart-btn{margin:8px 0 0}}
