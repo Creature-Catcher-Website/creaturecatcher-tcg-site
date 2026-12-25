@@ -63,7 +63,7 @@ const POSTS = [
 const NOTIFICATIONS = [
   { id: 'n1', title: 'Welcome to Creature Catcher', text: 'Our new website is live. Browse the shop and join the community.', date: 'Nov 18, 2026' },
   { id: 'n2', title: 'The full 1st Edition gallery is up', text: 'Every card in the set is now in the gallery. Filter by element or search by name.', date: 'Nov 18, 2026' },
-  { id: 'n3', title: 'First Edition Booster Box is sold out', text: 'We will announce the restock in the newsletter first.', date: 'Nov 18, 2026' }
+  { id: 'n3', title: 'First Edition Booster Box is sold out', text: 'We will announce the restock in the newsletter first.', date: 'Nov 18, 2026' },
   { id: 'n4', title: 'New battle deck coming soon', text: 'A new battle deck is coming to Creature Catcher! Keep checking back for live updates.', date: 'Dec 19, 2026' }
 ];
 
